@@ -1,0 +1,5 @@
+error: required prop `subtitle` follows optional prop `count`; OpenUI positional arguments require required props (non-`Option`) before optional ones
+ --> tests/ui/required_after_optional.rs:7:5
+  |
+7 |     subtitle: String,
+  |     ^^^^^^^^

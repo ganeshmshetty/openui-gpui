@@ -1,0 +1,31 @@
+[package]
+name = "openui-gpui-chat"
+description = "Native desktop chat reference application for openui-gpui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[[bin]]
+name = "openui-gpui-chat"
+path = "src/main.rs"
+
+[[example]]
+name = "chat"
+path = "examples/chat.rs"
+
+[dependencies]
+gpui = { workspace = true }
+openui-gpui-core = { workspace = true }
+openui-gpui = { workspace = true }
+openui-gpui-ui = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+unicode-segmentation = "1"
+ureq = { version = "3", features = ["json"] }
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support"] }

@@ -1,0 +1,5 @@
+error: `Duration` is not an OpenUI prop type; the model writes plain JSON, so use String (for example an ISO-8601 date), a model struct, or OpenUiValue
+ --> tests/ui/unsupported_named_type.rs:7:5
+  |
+7 |     timeout: Duration,
+  |     ^^^^^^^

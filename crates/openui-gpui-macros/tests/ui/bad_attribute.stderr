@@ -1,0 +1,5 @@
+error: unknown openui attribute; expected name, rename, description, default, skip, inline, integer, returns, or actions
+ --> tests/ui/bad_attribute.rs:5:14
+  |
+5 |     #[openui(nmae = "x")]
+  |              ^^^^

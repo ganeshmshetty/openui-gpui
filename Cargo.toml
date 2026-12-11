@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/openui-gpui-core",
+    "crates/openui-gpui-macros",
+    "crates/openui-gpui",
+    "crates/openui-gpui-ui",
+    "examples/chat",
+]
+default-members = ["examples/chat"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+repository = "https://github.com/ganeshmshetty/openui-gpui"
+authors = ["Ganesh M <ganeshm24122006@gmail.com>"]
+
+[workspace.dependencies]
+gpui = "0.2.2"
+
+# Internal crates
+openui-gpui-core = { path = "crates/openui-gpui-core", version = "0.1.0" }
+openui-gpui-macros = { path = "crates/openui-gpui-macros", version = "0.1.0" }
+openui-gpui = { path = "crates/openui-gpui", version = "0.1.0" }
+openui-gpui-ui = { path = "crates/openui-gpui-ui", version = "0.1.0" }
+
+# Core engine dependencies (kept free of UI toolkits and async runtimes)
+indexmap = { version = "2", features = ["serde"] }
+regex = "1"
+ryu-js = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+syntect = { version = "5.3", default-features = false, features = ["default-fancy", "default-themes"] }
+thiserror = "2"
+unicode-normalization = "0.1"
+
+# Proc-macro dependencies
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full", "extra-traits"] }
+trybuild = "1"
+
+[patch.crates-io]
+xattr = { path = "third_party/xattr" }

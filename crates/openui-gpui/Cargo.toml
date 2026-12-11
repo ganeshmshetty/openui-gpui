@@ -1,0 +1,27 @@
+[package]
+name = "openui-gpui"
+description = "GPUI runtime for OpenUI Lang: streaming OpenUiView, state, forms, actions, and async tools"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords = ["openui", "gpui", "genui", "streaming"]
+categories = ["gui"]
+
+[dependencies]
+gpui = { workspace = true, optional = true }
+indexmap = { workspace = true }
+openui-gpui-core = { workspace = true }
+openui-gpui-macros = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support"] }
+
+[features]
+default = ["gpui"]
+gpui = ["dep:gpui"]

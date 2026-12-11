@@ -1,0 +1,15 @@
+$team = ""
+root = Card([header, intro, form])
+header = CardHeader("Team offsite", "Tell me the shape of the group")
+intro = TextContent("I will turn this into a venue list, a rough budget, and a two-day agenda with real breaks in it.")
+form = Form("offsite", buttons, [nameField, monthField, sizeField])
+nameField = FormControl("Team name", nameInput)
+nameInput = Input("team", "e.g. Platform", "text", { required: true, minLength: 2 }, $team)
+monthField = FormControl("Month", monthSelect, "We will check availability for this month")
+monthItems = [SelectItem("may", "May"), SelectItem("jun", "June"), SelectItem("sep", "September")]
+monthSelect = Select("month", monthItems, "Choose a month", { required: true })
+sizeField = FormControl("Headcount", sizeInput)
+sizeInput = Input("size", "12", "number", { required: true })
+buttons = Buttons([submit, venue])
+submit = Button("Plan the offsite", @ToAssistant("Plan the team offsite"))
+venue = Button("Suggest a venue only", @ToAssistant("Suggest a venue only"), "secondary")

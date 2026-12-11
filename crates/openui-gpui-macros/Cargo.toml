@@ -1,0 +1,25 @@
+[package]
+name = "openui-gpui-macros"
+description = "Derive macros for typed OpenUI component libraries on GPUI"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords = ["openui", "gpui", "macros", "genui"]
+categories = ["development-tools::procedural-macro-helpers"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = { workspace = true }
+quote = { workspace = true }
+syn = { workspace = true }
+
+[dev-dependencies]
+indexmap = { workspace = true }
+openui-gpui = { workspace = true, default-features = false }
+trybuild = { workspace = true }

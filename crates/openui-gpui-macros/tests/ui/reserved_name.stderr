@@ -1,0 +1,5 @@
+error: `Action` is a reserved or built-in OpenUI name; a component cannot use it
+ --> tests/ui/reserved_name.rs:4:17
+  |
+4 | #[openui(name = "Action")]
+  |                 ^^^^^^^^

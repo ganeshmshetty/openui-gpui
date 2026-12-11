@@ -1,0 +1,13 @@
+# Local reference clones and upstream source (not part of this repo)
+reference/
+
+# Rust build output
+target/
+
+# macOS
+.DS_Store
+
+# Local planning notes and scratch renders
+plan.md
+local/
+.cargo/

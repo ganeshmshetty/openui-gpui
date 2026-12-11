@@ -1,0 +1,21 @@
+[package]
+name = "openui-gpui-ui"
+description = "OpenUI-styled GPUI component library and native GPU charts"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords = ["openui", "gpui", "ui", "charts"]
+categories = ["gui"]
+
+[dependencies]
+gpui = { workspace = true }
+indexmap = { workspace = true }
+openui-gpui = { workspace = true }
+syntect = { workspace = true }
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support"] }
